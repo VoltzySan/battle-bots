@@ -1,13 +1,13 @@
-# Battle Bots
+# Nuts & Knockouts
 
-Build a robot and fight your friends.
+Build a robot and fight your friends. This game used to be called Battle Bots.
 
 ## [Download the newest version](https://github.com/VoltzySan/battle-bots/releases/latest/download/Battle-Bots.zip)
 
 1. Unzip the whole folder. The game does not run from inside the zip.
 2. Start Steam and sign in. The game uses it to connect you.
-3. Run "Battle Bots.exe". Windows may warn about an unknown app, because the game is not signed yet.
-4. Play online, then pick a server from the list or type the code your friend gave you.
+3. Run "Nuts & Knockouts.exe". Windows may warn about an unknown app, because the game is not signed yet.
+4. Play online, then pick a lobby from the list or type the code your friend gave you.
 
 Steam shows you as playing Spacewar. That is normal while the game has no Steam page of its own.
 
